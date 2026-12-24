@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377" height="83" viewBox="0 0 377 83" role="img" aria-labelledby="name caption">
+  <rect width="377" height="83" rx="9" fill="#101B19"/>
+  <svg xmlns="http://www.w3.org/2000/svg" x="21" y="20" width="42" height="42" viewBox="0 0 32 32" fill="none">
+  <rect width="32" height="32" rx="9" fill="#155E75"/>
+  <path d="m7 10 4 13 5-10 5 10 4-13" stroke="#ECFEFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="7" cy="10" r="2" fill="#67E8F9"/>
+  <circle cx="25" cy="10" r="2" fill="#67E8F9"/>
+</svg>
+  <g font-family="Inter, system-ui, -apple-system, 'Segoe UI', sans-serif">
+    <text id="name" x="79" y="35" fill="#EEF1EE" font-size="18" font-weight="700" letter-spacing="-.4">Wirelit</text>
+    <text id="caption" x="79" y="58" fill="#B7C6BE" font-size="14.5" letter-spacing="-.2">Connect API documentation</text>
+  </g>
+  <path d="M343 34l10-10m-9 0h9v9" fill="none" stroke="#94B2A2" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
