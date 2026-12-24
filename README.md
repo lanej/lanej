@@ -1,4 +1,4 @@
-[![Josh Lane · CTO at EasyPost](assets/masthead.svg)](https://lanej.io/)
+[![Josh Lane · CTO at EasyPost](assets/masthead.webp)](https://lanej.io/)
 
 I started as a package handler at UPS and later supervised a team there. I joined EasyPost as an engineer in 2019. Today I lead technology strategy across product, platform, data, and infrastructure.
 

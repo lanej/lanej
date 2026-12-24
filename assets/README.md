@@ -1,6 +1,8 @@
 # Profile artwork
 
-The Bay Bridge masthead and Studio strip are 760 px wide. Each pair of 377 px project links shares a line with room for a space. A Markdown line break ends each pair. Narrow columns can wrap a pair between links, and individual images scale down to fit.
+The masthead uses the Northern California coast from [Sage Midnight](https://github.com/lanej/sage-midnight/tree/main/brand). The 1520 × 488 lossless WebP includes the name and title in DM Sans so the typography stays consistent across devices.
+
+The Studio strip is 760 px wide. Each pair of 377 px project links shares a line with room for a space. A Markdown line break ends each pair. Narrow columns can wrap a pair between links, and individual images scale down to fit.
 
 Keep the project name and caption in the README alt text in sync with the two visible text elements in each SVG. The links and alt text live in Markdown so the README works without tables or scripts.
 
@@ -12,6 +14,7 @@ Charmed, Wirelit, and Sage Midnight use their original vector marks. The other t
 
 | Artwork | Original | Source blob |
 | --- | --- | --- |
+| Northern California coast | [sage-midnight/brand/artwork/northern-coast.webp](https://github.com/lanej/sage-midnight/blob/main/brand/artwork/northern-coast.webp) | `3e0a9e974a5a8f59d79ba02408e22597819de371` |
 | Studio | [studio/indie/docs/brand/studio-lockup-midnight.svg](https://github.com/lanej/studio/blob/main/indie/docs/brand/studio-lockup-midnight.svg) | `2416340a12b425cfa7782278a95bf0b2aaaf49b1` |
 | Indie | [studio/indie/docs/brand/indie-mark.svg](https://github.com/lanej/studio/blob/main/indie/docs/brand/indie-mark.svg) | `952a897fcfeaae451be8df793ccc61fe07fade92` |
 | Morris | [studio/indie/docs/brand/morris-mark.svg](https://github.com/lanej/studio/blob/main/indie/docs/brand/morris-mark.svg) | `7f6802eb8efd2f7937cd76f83e7c7e73fee3abcb` |
