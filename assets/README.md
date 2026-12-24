@@ -1,10 +1,12 @@
 # Profile artwork
 
-The README uses local Markdown images and keeps each repository name and link in plain text. The small PNGs have a native size of 20 × 20 px so the layout needs no HTML sizing attributes or tables.
+The Bay Bridge masthead and Studio strip are 760 px wide. Each pair of 377 px project links shares a line with room for a space. A Markdown line break ends each pair. Narrow columns can wrap a pair between links, and individual images scale down to fit.
+
+Keep the project name and caption in the README alt text in sync with the two visible text elements in each SVG. The links and alt text live in Markdown so the README works without tables or scripts.
 
 `studio-suite.svg` places the Full Spectrum lockup and six companion marks on one Midnight surface. The marks retain their original geometry, colors, and embedded notices. IDs are scoped to each mark.
 
-The Socrates thumbnail uses the illustration from the essay, cropped and brightened for legibility. Charmed uses its Sage accent. The Sage Midnight thumbnail uses Josh Lane’s original crescent, leaf, and star from `sage-midnight.svg`. The other thumbnails use the project artwork below.
+Charmed, Wirelit, and Sage Midnight use their original vector marks. The other three project links embed PNG thumbnails at three times their display size. The Socrates illustration is cropped and brightened for legibility.
 
 ## Sources
 

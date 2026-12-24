@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377" height="83" viewBox="0 0 377 83" role="img" aria-labelledby="name caption">
+  <rect width="377" height="83" rx="9" fill="#101B19"/>
+  <svg x="22" y="18.5" width="40" height="45" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 72" class="charmed-symbol" fill="none" stroke="#ACC8B7" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="Charmed terminal talisman" focusable="false">
+  <circle cx="32" cy="11" r="5"/>
+  <path d="M32 16v2"/>
+  <path d="M15 18h34l7 7v25L32 66 8 50V25Z"/>
+  <path d="M8 30h48M19 39l7 7-7 7M34 52h10"/>
+  <g fill="#ACC8B7" stroke="none"><circle cx="17" cy="24" r="1.5"/><circle cx="24" cy="24" r="1.5"/></g>
+</svg>
+  <g font-family="Inter, system-ui, -apple-system, 'Segoe UI', sans-serif">
+    <text id="name" x="79" y="35" fill="#EEF1EE" font-size="18" font-weight="700" letter-spacing="-.4">Charmed</text>
+    <text id="caption" x="79" y="58" fill="#B7C6BE" font-size="14.5" letter-spacing="-.2">Terminal components for Go</text>
+  </g>
+  <path d="M343 34l10-10m-9 0h9v9" fill="none" stroke="#94B2A2" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

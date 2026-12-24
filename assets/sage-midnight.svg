@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377" height="83" viewBox="0 0 377 83" role="img" aria-labelledby="name caption">
+  <rect width="377" height="83" rx="9" fill="#101B19"/>
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" x="21" y="20" width="42" height="42" role="img" aria-label="Sage Midnight">
+  <title>Sage Midnight</title>
+  <path fill="#ACC8B7" d="M47 4C18 7 1 32 5 59C9 83 31 99 56 95C79 92 95 71 96 46C76 58 47 43 32 73C50 58 67 64 83 56C65 72 41 64 25 86C36 58 10 37 47 4Z"/>
+  <path fill="#E8C88B" d="M69 6C70.7 19 75 23.5 87 25C75 27 71 31 69 44C67 31 63 27 51 25C63 23 67.3 19 69 6Z"/>
+</svg>
+  <g font-family="Inter, system-ui, -apple-system, 'Segoe UI', sans-serif">
+    <text id="name" x="79" y="35" fill="#EEF1EE" font-size="18" font-weight="700" letter-spacing="-.4">Sage Midnight</text>
+    <text id="caption" x="79" y="58" fill="#B7C6BE" font-size="14.5" letter-spacing="-.2">Color for code and reading</text>
+  </g>
+  <path d="M343 34l10-10m-9 0h9v9" fill="none" stroke="#94B2A2" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
