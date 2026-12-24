@@ -1,8 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="600" height="374" viewBox="0 0 600 374" role="img" aria-labelledby="suite-title suite-desc">
-<title id="suite-title">Studio — a workshop for coding agents</title>
-<desc id="suite-desc">Studio's original Full Spectrum lockup and six companion marks: Indie, Morris, Producer, Stagehand, Copydesk, and Publisher.</desc>
-<rect width="600" height="374" rx="12" fill="#0D1513"/>
-<svg x="10" y="4" width="285" height="105.55" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 432 160" role="img" aria-label="Studio">
+<svg xmlns="http://www.w3.org/2000/svg" width="552" height="84" viewBox="0 0 552 84" role="img" aria-labelledby="suite-title suite-desc">
+<title id="suite-title">Studio</title>
+<desc id="suite-desc">The Full Spectrum aperture and wordmark, followed by Indie, Morris, Producer, Stagehand, Copydesk, and Publisher.</desc>
+<rect width="552" height="84" rx="10" fill="#0D1513"/>
+<path d="M210 20V64" stroke="#34473C"/>
+<svg x="6" y="7" width="189" height="70" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 432 160" role="img" aria-label="Studio">
   <title>Studio</title>
   <desc>Studio Full Spectrum aperture and outlined wordmark on a Midnight canvas.</desc>
 <rect width="432" height="160" fill="#0D1513"/>
@@ -23,15 +24,8 @@
   <path d="M390.28000000000003 72.08Q390.28000000000003 82.96 384.84000000000003 88.88Q379.40000000000003 94.8 369.88 94.8Q364.04 94.8 359.44000000000005 92.16Q354.84000000000003 89.52 352.24 84.44Q349.64 79.36 349.64 72.08Q349.64 61.2 355.12 55.36Q360.6 49.519999999999996 370.12 49.519999999999996Q375.96000000000004 49.519999999999996 380.52000000000004 52.16Q385.08000000000004 54.8 387.68000000000006 59.8Q390.28000000000003 64.8 390.28000000000003 72.08ZM362.68 72.08Q362.68 78.56 364.4 81.88Q366.12 85.2 370.04 85.2Q373.96000000000004 85.2 375.6 81.88Q377.24 78.56 377.24 72.08Q377.24 65.6 375.6 62.36Q373.96000000000004 59.12 369.96000000000004 59.12Q366.04 59.12 364.36 62.36Q362.68 65.6 362.68 72.08Z"/>
 </g></g>
 </svg>
-<g font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif"><text x="301" y="47" fill="#EEF1EE" font-size="22" font-weight="650">A workshop for</text><text x="301" y="73" fill="#ACC8B7" font-size="22" font-weight="650">coding agents</text></g>
-<rect x="12" y="112" width="188" height="120" rx="8" fill="#17231E"/>
-<path d="M24 117H188" stroke="#C4B2D9" stroke-width="3" stroke-linecap="round"/>
-<svg x="75" y="125" width="62" height="62" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-labelledby="indie-title indie-desc"><title id="indie-title">Indie four-pointed star</title><desc id="indie-desc">Geometric rendering of Indie’s canonical Unicode glyph, ✦ U+2726.</desc><g transform="translate(0 0) scale(1)"><path d="M128 20 C139 87 169 117 236 128 C169 139 139 169 128 236 C117 169 87 139 20 128 C87 117 117 87 128 20Z" fill="#C4B2D9"/></g></svg>
-<text x="106" y="206" text-anchor="middle" fill="#C4B2D9" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="22" font-weight="650">Indie</text>
-<text x="106" y="223" text-anchor="middle" fill="#D7DFD9" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="16">Conversation</text>
-<rect x="206" y="112" width="188" height="120" rx="8" fill="#17231E"/>
-<path d="M218 117H382" stroke="#8CC5CC" stroke-width="3" stroke-linecap="round"/>
-<svg x="269" y="125" width="62" height="62" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-labelledby="morris-title morris-desc">
+<svg x="234" y="24" width="36" height="36" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-labelledby="indie-title indie-desc"><title id="indie-title">Indie four-pointed star</title><desc id="indie-desc">Geometric rendering of Indie’s canonical Unicode glyph, ✦ U+2726.</desc><g transform="translate(0 0) scale(1)"><path d="M128 20 C139 87 169 117 236 128 C169 139 139 169 128 236 C117 169 87 139 20 128 C87 117 117 87 128 20Z" fill="#C4B2D9"/></g></svg>
+<svg x="286" y="24" width="36" height="36" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-labelledby="morris-title morris-desc">
   <title id="morris-title">Morris</title>
   <desc id="morris-desc">An eye looks through a sage lens at the center of an aqua viewfinder.</desc>
   <path d="M24 84V48Q24 24 48 24H84 M172 24H208Q232 24 232 48V84 M232 172V208Q232 232 208 232H172 M84 232H48Q24 232 24 208V172"
@@ -40,11 +34,7 @@
   <path d="M80 128C108 84 148 84 176 128C148 172 108 172 80 128Z M112 128a16 16 0 1 0 32 0a16 16 0 1 0 -32 0Z"
         fill="#EEF1EE" fill-rule="evenodd"/>
 </svg>
-<text x="300" y="206" text-anchor="middle" fill="#8CC5CC" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="22" font-weight="650">Morris</text>
-<text x="300" y="223" text-anchor="middle" fill="#D7DFD9" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="16">Discovery</text>
-<rect x="400" y="112" width="188" height="120" rx="8" fill="#17231E"/>
-<path d="M412 117H576" stroke="#95B5D3" stroke-width="3" stroke-linecap="round"/>
-<svg x="463" y="125" width="62" height="62" xmlns="http://www.w3.org/2000/svg" viewBox="-59.739316 -1386.350427 1354.700855 1354.700855" role="img" aria-label="Producer open clapperboard"><title id="producer-title">Producer open clapperboard</title><desc>Blue clapperboard with alternating blue and off-white stripes on the raised arm.</desc><metadata>Producer. Glyph: nf-md-movie_open, U+F0FCE. Material Design Icons by Pictogrammers, as distributed by Nerd Fonts in Hack Nerd Font Mono v3.4.0. Source outline preserved; extracted, reframed and colored for this specimen. Upstream font: https://github.com/ryanoasis/nerd-fonts/blob/v3.4.0/patched-fonts/Hack/Regular/HackNerdFontMono-Regular.ttf
+<svg x="338" y="24" width="36" height="36" xmlns="http://www.w3.org/2000/svg" viewBox="-59.739316 -1386.350427 1354.700855 1354.700855" role="img" aria-label="Producer open clapperboard"><title id="producer-title">Producer open clapperboard</title><desc>Blue clapperboard with alternating blue and off-white stripes on the raised arm.</desc><metadata>Producer. Glyph: nf-md-movie_open, U+F0FCE. Material Design Icons by Pictogrammers, as distributed by Nerd Fonts in Hack Nerd Font Mono v3.4.0. Source outline preserved; extracted, reframed and colored for this specimen. Upstream font: https://github.com/ryanoasis/nerd-fonts/blob/v3.4.0/patched-fonts/Hack/Regular/HackNerdFontMono-Regular.ttf
 
 Hack font license (preserved from the source font's name ID 13):
 https://github.com/ryanoasis/nerd-fonts/blob/v3.4.0/patched-fonts/Hack/Regular/LICENSE.md
@@ -326,11 +316,7 @@ https://www.apache.org/licenses/LICENSE-2.0
    limitations under the License.
 
 </metadata><g transform="scale(1,-1)"><path fill="#95B5D3" d="M29 836V230Q29 182 64.0 147.0Q99 112 147 112H1115Q1163 112 1198.5 147.0Q1234 182 1234 230V836Z"/><path fill="#EEF1EE" d="M1166 1306 928 1261 1092 1045 1211 1071Z"/><path fill="#95B5D3" d="M750 1224 631 1201 798 989 914 1012Z"/><path fill="#EEF1EE" d="M453 1167 334 1142 501 929 620 952Z"/><path fill="#95B5D3" d="M159 1108 99 1096Q51 1085 23.0 1044.0Q-5 1003 3 952L29 836L323 893Z"/></g></svg>
-<text x="494" y="206" text-anchor="middle" fill="#95B5D3" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="22" font-weight="650">Producer</text>
-<text x="494" y="223" text-anchor="middle" fill="#D7DFD9" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="16">Execution</text>
-<rect x="12" y="238" width="188" height="120" rx="8" fill="#17231E"/>
-<path d="M24 243H188" stroke="#B7CB91" stroke-width="3" stroke-linecap="round"/>
-<svg x="75" y="251" width="62" height="62" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-labelledby="stagehand-title stagehand-desc">
+<svg x="390" y="24" width="36" height="36" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-labelledby="stagehand-title stagehand-desc">
 <title id="stagehand-title">Stagehand hand truck</title>
 <desc id="stagehand-desc">Lichen frame and wheel carrying two periwinkle crates.</desc>
 <metadata>Stagehand hand truck. nf-md-dolly, U+F0E9E. Material Design Icons by Pictogrammers as distributed in Hack Nerd Font Mono v3.4.0. Original glyph outline extracted, centered and colored for Stagehand. Source: https://pictogrammers.com/library/mdi/icon/dolly/ and https://github.com/ryanoasis/nerd-fonts/blob/v3.4.0/patched-fonts/Hack/Regular/HackNerdFontMono-Regular.ttf
@@ -618,11 +604,7 @@ https://www.apache.org/licenses/LICENSE-2.0
 <path fill="#B7CB91" d="M133.38408 219.70433Q124.41062 222.93477 115.79609 218.89671Q107.18157 214.85866 103.59218 205.79546Q100.0028 196.73226 104.13059 188.028Q108.25838 179.32375 117.41131 176.00356Q126.56425 172.68338 135.35824 176.81118Q144.15223 180.93897 147.38268 189.91243Q150.61313 198.88589 146.6648 207.67989Q142.71648 216.47388 133.38408 219.70433ZM109.3352 154.19805Q91.38827 160.83841 83.13269 178.24693Q74.8771 195.65545 81.338 213.96131Q87.79889 232.26717 105.56634 240.16382Q123.3338 248.06047 141.46019 241.50984Q159.58659 234.95921 167.6627 217.46096Q175.73882 199.96271 169.27793 181.92605Q162.81703 163.88939 145.04958 155.72354Q127.28212 147.55769 109.3352 154.19805ZM230.65641 147.01928 175.37988 167.29931Q177.89245 172.14498 179.86661 177.61879Q181.84077 183.0926 182.91759 189.01509L238.55306 168.91453ZM17.44694 11.52V34.49206H53.69973L94.97766 148.0961Q99.28492 145.40406 105.02794 143.25043Q110.77095 141.0968 116.87291 140.37892L69.85196 11.52Z"/>
 <path fill="#B7BDE3" d="M179.68714 41.49136 103.23324 69.48857 119.02654 113.09959 195.48044 85.28186ZM221.68295 87.9739 123.3338 124.04722 129.07682 139.3021Q151.331 140.91733 167.84217 157.4285L237.47624 131.7644Z"/>
 </svg>
-<text x="106" y="332" text-anchor="middle" fill="#B7CB91" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="22" font-weight="650">Stagehand</text>
-<text x="106" y="349" text-anchor="middle" fill="#D7DFD9" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="16">Worktrees</text>
-<rect x="206" y="238" width="188" height="120" rx="8" fill="#17231E"/>
-<path d="M218 243H382" stroke="#DDA783" stroke-width="3" stroke-linecap="round"/>
-<svg x="269" y="251" width="62" height="62" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-labelledby="copydesk-title copydesk-desc">
+<svg x="442" y="24" width="36" height="36" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-labelledby="copydesk-title copydesk-desc">
 <title id="copydesk-title">Copydesk pen nib</title>
 <desc id="copydesk-desc">Copper nib with a black collar outlined in sage gray.</desc>
 <metadata>Copydesk pen nib. Reframed and colored with an inset collar edge from Font Awesome Free Pen Nib by Fonticons, Inc., as distributed in Hack Nerd Font Mono v3.4.0, nf-fa-pen_nib (U+EE75). Icon: https://fontawesome.com/icons/pen-nib?f=classic&amp;s=solid. Font source: https://github.com/ryanoasis/nerd-fonts/blob/v3.4.0/patched-fonts/Hack/Regular/HackNerdFontMono-Regular.ttf
@@ -851,11 +833,7 @@ Except as contained in this notice, the names of Gnome, the Gnome Foundation, an
   <path d="M179.39541 19.07699Q186.9524 11.52 197.53219 11.52Q208.11198 11.52 215.8579 19.07699L236.82855 40.23657Q244.38554 47.79356 244.38554 58.37335Q244.38554 68.95313 236.82855 76.51013L211.3237 102.01497L154.07949 44.77076L179.39541 19.07699Z" stroke-width="2" vector-effect="non-scaling-stroke"/>
 </g>
 </svg>
-<text x="300" y="332" text-anchor="middle" fill="#DDA783" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="22" font-weight="650">Copydesk</text>
-<text x="300" y="349" text-anchor="middle" fill="#D7DFD9" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="16">Editing</text>
-<rect x="400" y="238" width="188" height="120" rx="8" fill="#17231E"/>
-<path d="M412 243H576" stroke="#D89DAE" stroke-width="3" stroke-linecap="round"/>
-<svg x="463" y="251" width="62" height="62" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-labelledby="publisher-title publisher-desc">
+<svg x="494" y="24" width="36" height="36" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-labelledby="publisher-title publisher-desc">
 <title id="publisher-title">Publisher hand stamp</title>
 <desc id="publisher-desc">Rose hand stamp over an off-white impression, on a transparent background.</desc>
 <metadata>Publisher hand stamp. The two paths, reframed and colored, come from nf-md-stamper (U+F0D39), Material Design Icons by Pictogrammers, in Hack Nerd Font Mono Regular v3.4.0.
@@ -1146,6 +1124,4 @@ https://www.apache.org/licenses/LICENSE-2.0
 <path fill="#EEF1EE" d="M155 172V17H1078V172Z"/>
 </g>
 </svg>
-<text x="494" y="332" text-anchor="middle" fill="#D89DAE" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="22" font-weight="650">Publisher</text>
-<text x="494" y="349" text-anchor="middle" fill="#D7DFD9" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="16">Delivery</text>
 </svg>

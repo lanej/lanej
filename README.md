@@ -1,51 +1,38 @@
-# [![Josh Lane — software, AI, and systems design](assets/profile.svg)](https://lanej.io/)
+# Josh Lane
 
-**Engineer. CTO at EasyPost.**
+**CTO at EasyPost · Engineer**
 
-My work spans software, infrastructure, and the design of organizations. AI can produce code faster; it doesn't resolve what should be built or establish that the result is correct. I build tools to spend human attention where judgment matters and make the rest of the work verifiable.
+I started as a package handler at UPS and later supervised a team there. I joined EasyPost as an engineer in 2019. Today I lead technology strategy across product, platform, data, and infrastructure.
 
-[Writing](https://lanej.io/writing/) · [Labs](https://lanej.io/labs/) · [About](https://lanej.io/about/)
+A cheaper shipping label can cost more once you count the support call and the replacement shipment. I’m interested in how we design software and organize teams so those costs inform the next decision.
 
-## What I'm building
+[Writing](https://lanej.io/writing/) · [Work](https://lanej.io/record/) · [Labs](https://lanej.io/labs/) · [About](https://lanej.io/about/)
 
-### Agent-assisted software development
+## Selected writing
 
-[![Studio — a workshop for coding agents, with Indie, Morris, Producer, Stagehand, Copydesk, and Publisher](assets/studio-suite.svg)](https://github.com/lanej/studio)
+- [Lead With Problems](https://lanej.io/writing/lead-with-problems/) — How much have you already decided when you ask a team to build a dashboard?
+- [Systems That Remember](https://lanej.io/writing/systems-that-remember/) — How to build the lesson from an outage into the system itself.
 
-**[Studio](https://github.com/lanej/studio)** connects discovery, approved plans, isolated execution, review, and delivery without handing every decision to an agent. [Documentation](https://lanej.io/studio/) · [Brand identities](https://github.com/lanej/studio/blob/main/docs/branding.md)
+## Open-source projects
 
-**[Socrates](https://github.com/lanej/socrates)** — Challenge assumptions, settle decisions, and preserve the minimum durable specification of what a system must do and why.
+[![Studio with Indie, Morris, Producer, Stagehand, Copydesk, and Publisher](assets/studio-suite.svg)](https://github.com/lanej/studio)
 
-### Working environments and interface design
+**[Studio](https://github.com/lanej/studio)** is my workshop for coding agents. I can review a plan in Neovim, run agents in separate checkouts, and inspect each change before it ships. [How it works](https://lanej.io/writing/studio/)
 
-[![Dotfiles — keyboard-driven workspace](assets/lockup-dotfiles.svg)](https://github.com/lanej/dotfiles)
+![](assets/socrates.png) **[Socrates](https://github.com/lanej/socrates)** — Test assumptions and record what a system must do and why.
 
-My everyday workspace for Neovim, Zellij, Kitty, repository navigation, and coding agents. [Source](https://github.com/lanej/dotfiles) · [Documentation](https://lanej.io/dotfiles/)
+![](assets/dotfiles.png) **[Dotfiles](https://github.com/lanej/dotfiles)** — My daily workspace in Neovim, Zellij, and Kitty.
 
-[![Sage Midnight — color system](assets/lockup-sage-midnight.svg)](https://github.com/lanej/sage-midnight)
+![](assets/sage-midnight.png) **[Sage Midnight](https://github.com/lanej/sage-midnight)** — A dark palette for code, terminals, and reading.
 
-A shared dark color system for code, terminals, interfaces, and long-form reading. [Source](https://github.com/lanej/sage-midnight) · [Palette](https://lanej.io/sage-midnight/)
+![](assets/charmed.png) **[Charmed](https://github.com/lanej/charmed)** — Reusable terminal components for Go.
 
-[![Charmed — terminal design system](assets/lockup-charmed.svg)](https://github.com/lanej/charmed)
+![](assets/wirelit.png) **[Wirelit](https://github.com/lanej/wirelit)** — Generate Connect API documentation from Protobuf descriptors.
 
-A Go design system for terminal interfaces, with reusable components and native rendering fixtures. [Source](https://github.com/lanej/charmed) · [Component guide](https://lanej.io/charmed/)
-
-### Contracts and feedback
-
-[![Wirelit — Connect API documentation](assets/lockup-wirelit.svg)](https://github.com/lanej/wirelit)
-
-Generate Connect API references directly from Protobuf descriptors, including HTTP/JSON representations and executable examples. [Source](https://github.com/lanej/wirelit) · [Documentation](https://lanej.io/wirelit/)
-
-[![Viewrule — executable design constraints](assets/lockup-viewrule.svg)](https://github.com/lanej/viewrule)
-
-Turn written design constraints into browser checks that give coding agents concrete feedback. [Source](https://github.com/lanej/viewrule)
-
-## How I work
-
-Use explicit constraints and typed interfaces. Move feedback earlier. Match human review to risk. Keep ownership and verification evidence visible.
-
-I work primarily in Go, Rust, and TypeScript, with Neovim as my editor. I sponsor [Neovim](https://neovim.io/).
+![](assets/viewrule.png) **[Viewrule](https://github.com/lanej/viewrule)** — Turn design rules into automated browser checks.
 
 ---
 
-[**lanej.io**](https://lanej.io/) · [Open source](https://lanej.io/open-source/) · [LinkedIn](https://www.linkedin.com/in/lanejoshlane/)
+I work mostly in Go, Rust, and TypeScript. I sponsor [Neovim](https://neovim.io/).
+
+[**lanej.io**](https://lanej.io/) · [More open source](https://lanej.io/open-source/) · [LinkedIn](https://www.linkedin.com/in/lanejoshlane/)
