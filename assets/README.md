@@ -17,3 +17,7 @@ The source blob IDs below record the exact versions used for this refresh. The P
 | Wirelit | [lanej.github.com/static/logos/projects/wirelit.svg](https://github.com/lanej/lanej.github.com/blob/master/static/logos/projects/wirelit.svg) | `f1eeba313121d0c00a2a5855576619d3f280b541` |
 | Dotfiles | [lanej.github.com/static/logos/projects/dotfiles.png](https://github.com/lanej/lanej.github.com/blob/master/static/logos/projects/dotfiles.png) | `f7b328689796fe19ed9b2f8492bfc8b7d93c1873` |
 | Viewrule | [lanej.github.com/static/logos/projects/viewrule.png](https://github.com/lanej/lanej.github.com/blob/master/static/logos/projects/viewrule.png) | `1898d24e6180dd1030595c0ca3151e50b2f009bf` |
+
+## Profile lockups
+
+The `lockup-*.svg` compositions retain each original mark and its colors, using Sage Midnight typography and framing. The two raster marks are embedded as PNG data in their SVG lockups, rather than fetched externally at render time. The Studio companion grid uses three columns and two rows to preserve legibility at phone widths. The README uses native Markdown image links outside of tables and keeps text links as a fallback when images are disabled.
