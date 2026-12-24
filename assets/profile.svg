@@ -1,11 +1,28 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="760" height="136" viewBox="0 0 760 136" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="176" viewBox="0 0 760 176" role="img" aria-labelledby="title desc">
   <title id="title">Josh Lane</title>
-  <desc id="desc">Sage Midnight wordmark for software, AI, and systems design.</desc>
-  <!-- Sage Midnight: Midnight, Snow, Sage, Stone, and Moss.
-       Source: https://github.com/lanej/sage-midnight -->
-  <rect width="760" height="136" rx="8" fill="#0D1513"/>
-  <path d="M28 28V108" stroke="#ACC8B7" stroke-width="3" stroke-linecap="round"/>
-  <text x="48" y="72" fill="#EEF1EE" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="44" font-weight="650" letter-spacing="-1.5">Josh Lane</text>
-  <text x="50" y="100" fill="#ACC8B7" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="16" font-weight="500" letter-spacing="1.1">SOFTWARE · AI · SYSTEMS DESIGN</text>
-  <path d="M50 117H732" stroke="#6B8575" stroke-opacity=".38"/>
+  <desc id="desc">Software, AI and systems design. Sage Midnight colors arranged in a spectrum.</desc>
+  <rect width="760" height="176" rx="12" fill="#0D1513"/>
+  <path d="M28 28V137" stroke="#ACC8B7" stroke-width="3" stroke-linecap="round"/>
+  <g font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif">
+    <text x="48" y="48" fill="#A3B1A7" font-size="14" font-weight="500" letter-spacing="2.2">ENGINEER · TECHNOLOGY EXECUTIVE</text>
+    <text x="46" y="99" fill="#EEF1EE" font-size="46" font-weight="700" letter-spacing="-1.5">Josh Lane</text>
+    <text x="49" y="133" font-size="18" font-weight="500"><tspan fill="#ACC8B7">Software</tspan><tspan fill="#6B8575">  /  </tspan><tspan fill="#8CC5CC">AI</tspan><tspan fill="#6B8575">  /  </tspan><tspan fill="#E8C88B">Systems design</tspan></text>
+  </g>
+  <g aria-hidden="true">
+    <rect x="514" y="29" width="37" height="34" rx="4" fill="#52B096"/>
+    <rect x="557" y="29" width="37" height="34" rx="4" fill="#8FB9A8"/>
+    <rect x="600" y="29" width="37" height="34" rx="4" fill="#ACC8B7"/>
+    <rect x="643" y="29" width="37" height="34" rx="4" fill="#B7CB91"/>
+    <rect x="686" y="29" width="37" height="34" rx="4" fill="#A6CD82"/>
+    <rect x="514" y="69" width="37" height="34" rx="4" fill="#6FA3DC"/>
+    <rect x="557" y="69" width="37" height="34" rx="4" fill="#95B5D3"/>
+    <rect x="600" y="69" width="37" height="34" rx="4" fill="#8CC5CC"/>
+    <rect x="643" y="69" width="37" height="34" rx="4" fill="#B7BDE3"/>
+    <rect x="686" y="69" width="37" height="34" rx="4" fill="#C4B2D9"/>
+    <rect x="514" y="109" width="37" height="34" rx="4" fill="#D89DAE"/>
+    <rect x="557" y="109" width="37" height="34" rx="4" fill="#F18C96"/>
+    <rect x="600" y="109" width="37" height="34" rx="4" fill="#DDA783"/>
+    <rect x="643" y="109" width="37" height="34" rx="4" fill="#E8C88B"/>
+    <rect x="686" y="109" width="37" height="34" rx="4" fill="#EEF1EE"/>
+  </g>
 </svg>

@@ -10,19 +10,28 @@ My work spans software, infrastructure, and the design of organizations. AI can 
 
 ### Agent-assisted software development
 
-- **[Studio](https://github.com/lanej/studio)** — From discovery and approved plans to isolated execution, review, and delivery. Indie, Producer, Publisher, Copydesk, Stagehand, and OneSheet connect those stages without handing every decision to an agent. [Documentation](https://lanej.io/studio/)
-- **[Socrates](https://github.com/lanej/socrates)** — A specification practice for challenging assumptions, settling decisions, and preserving the minimum durable explanation of what a system must do and why.
+[![Studio — a workshop for coding agents. Indie, Morris, Producer, Stagehand, Copydesk, and Publisher.](assets/studio-suite.svg)](https://github.com/lanej/studio)
+
+**[Studio](https://github.com/lanej/studio)** brings discovery, approved plans, isolated execution, review, and delivery together. Indie, Morris, Producer, Stagehand, Copydesk, Publisher, and OneSheet connect those stages without handing every decision to an agent.
+
+[Documentation](https://lanej.io/studio/) · [Brand identities](https://github.com/lanej/studio/blob/main/docs/branding.md)
+
+**[Socrates](https://github.com/lanej/socrates)** — A specification practice for challenging assumptions, settling decisions, and preserving the minimum durable explanation of what a system must do and why.
 
 ### Working environments and interface design
 
-- **[Dotfiles](https://github.com/lanej/dotfiles)** — My everyday keyboard-driven workspace: Neovim, Zellij, Kitty, repository navigation, and coding agents. [Documentation](https://lanej.io/dotfiles/)
-- **[Sage Midnight](https://github.com/lanej/sage-midnight)** — A shared dark color system for code, terminals, interfaces, and long-form reading. Named swatches, semantic roles, and generated themes. [Palette](https://lanej.io/sage-midnight/)
-- **[Charmed](https://github.com/lanej/charmed)** — A Go design system for terminal interfaces, with reusable components, interaction conventions, and native rendering fixtures. [Component guide](https://lanej.io/charmed/)
+| | Project |
+| :---: | :--- |
+| <a href="https://github.com/lanej/dotfiles"><img src="assets/dotfiles.png" alt="Dotfiles" width="64"></a> | **[Dotfiles](https://github.com/lanej/dotfiles)** — My keyboard-driven workspace: Neovim, Zellij, Kitty, repository navigation, and coding agents. [Documentation](https://lanej.io/dotfiles/) |
+| <a href="https://github.com/lanej/sage-midnight"><img src="assets/sage-midnight.svg" alt="Sage Midnight palette specimen" width="64"></a> | **[Sage Midnight](https://github.com/lanej/sage-midnight)** — A shared dark color system for code, terminals, interfaces, and long-form reading. Named swatches, semantic roles, and generated themes. [Palette](https://lanej.io/sage-midnight/) |
+| <a href="https://github.com/lanej/charmed"><img src="assets/charmed.svg" alt="Charmed terminal talisman" width="64"></a> | **[Charmed](https://github.com/lanej/charmed)** — A Go design system for terminal interfaces, with reusable components, interaction conventions, and native rendering fixtures. [Component guide](https://lanej.io/charmed/) |
 
 ### Contracts and feedback
 
-- **[Wirelit](https://github.com/lanej/wirelit)** — Generate Connect API reference documentation directly from Protobuf descriptors, including actual HTTP/JSON representations and executable examples. [Documentation](https://lanej.io/wirelit/)
-- **[Viewrule](https://github.com/lanej/viewrule)** — Turn written design constraints into browser checks that give coding agents concrete feedback.
+| | Project |
+| :---: | :--- |
+| <a href="https://github.com/lanej/wirelit"><img src="assets/wirelit.svg" alt="Wirelit" width="64"></a> | **[Wirelit](https://github.com/lanej/wirelit)** — Generate Connect API reference documentation directly from Protobuf descriptors, including actual HTTP/JSON representations and executable examples. [Documentation](https://lanej.io/wirelit/) |
+| <a href="https://github.com/lanej/viewrule"><img src="assets/viewrule.png" alt="Viewrule" width="64"></a> | **[Viewrule](https://github.com/lanej/viewrule)** — Turn written design constraints into browser checks that give coding agents concrete feedback. |
 
 ## How I work
 
