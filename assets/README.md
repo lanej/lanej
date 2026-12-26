@@ -1,6 +1,6 @@
 # Profile artwork
 
-The masthead uses the Northern California coast from [Sage Midnight](https://github.com/lanej/sage-midnight/tree/main/brand). The 1520 × 488 lossless WebP includes the name and title in DM Sans so the typography stays consistent across devices.
+The masthead uses the Northern California coast from [Headland](https://github.com/lanej/sage-midnight/tree/main/brand/headland). The 1520 × 488 lossless WebP includes the name and title in DM Sans so the typography stays consistent across devices.
 
 The Studio strip is 760 px wide. Each pair of 377 px project links shares a line with room for a space. A Markdown line break ends each pair. Narrow columns can wrap a pair between links, and individual images scale down to fit.
 
@@ -8,7 +8,7 @@ Keep the project name and caption in the README alt text in sync with the two vi
 
 `studio-suite.svg` places the Full Spectrum lockup and six companion marks on one Midnight surface. The marks retain their original geometry, colors, and embedded notices. IDs are scoped to each mark.
 
-Charmed, Wirelit, and Sage Midnight use their original vector marks. The other three project links embed PNG thumbnails at three times their display size. The Socrates illustration is cropped and brightened for legibility.
+Charmed, Wirelit, and Headland use their original vector marks. The other three project links embed PNG thumbnails at three times their display size. The Socrates illustration is cropped and brightened for legibility.
 
 ## Sources
 
@@ -27,4 +27,4 @@ Charmed, Wirelit, and Sage Midnight use their original vector marks. The other t
 | Dotfiles | [lanej.github.com/static/logos/projects/dotfiles.png](https://github.com/lanej/lanej.github.com/blob/master/static/logos/projects/dotfiles.png) | `f7b328689796fe19ed9b2f8492bfc8b7d93c1873` |
 | Viewrule | [lanej.github.com/static/logos/projects/viewrule.png](https://github.com/lanej/lanej.github.com/blob/master/static/logos/projects/viewrule.png) | `1898d24e6180dd1030595c0ca3151e50b2f009bf` |
 | Socrates | [lanej.github.com/content/writing/socrates/socrates-bust.webp](https://github.com/lanej/lanej.github.com/blob/master/content/writing/socrates/socrates-bust.webp) | `def8c8450d68cd02a6f7ce38522c94b3e597b1ac` |
-| Sage Midnight | Josh Lane, original `sage-midnight.svg` | `e318958b4aae8087ff324129923c5479052102dc` |
+| Headland | [Headland primary mark](https://github.com/lanej/sage-midnight/blob/main/brand/headland/marks/headland.svg) | `e642bdef947fd0b1c65a25a78af67f43f9052d98` |

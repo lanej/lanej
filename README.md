@@ -21,7 +21,7 @@ How to build the lesson from an outage into the system itself.
 **[Studio](https://github.com/lanej/studio)** is my workshop for coding agents. I can review a plan in Neovim, run agents in separate checkouts, and inspect each change before it ships. [How it works](https://lanej.io/writing/studio/)
 
 [![Socrates — From assumptions to specifications](assets/socrates.svg)](https://github.com/lanej/socrates) [![Dotfiles — Neovim, Zellij, and Kitty](assets/dotfiles.svg)](https://github.com/lanej/dotfiles)\
-[![Sage Midnight — Color for code and reading](assets/sage-midnight.svg)](https://github.com/lanej/sage-midnight) [![Charmed — Terminal components for Go](assets/charmed.svg)](https://github.com/lanej/charmed)\
+[![Headland — Color for code and reading](assets/headland.svg)](https://github.com/lanej/sage-midnight) [![Charmed — Terminal components for Go](assets/charmed.svg)](https://github.com/lanej/charmed)\
 [![Wirelit — Connect API documentation](assets/wirelit.svg)](https://github.com/lanej/wirelit) [![Viewrule — Design checks in the browser](assets/viewrule.svg)](https://github.com/lanej/viewrule)
 
 I work mostly in Go, Rust, and TypeScript. I sponsor [Neovim](https://neovim.io/).
