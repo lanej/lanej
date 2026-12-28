@@ -27,4 +27,4 @@ Charmed, Wirelit, and Headland use their original vector marks. The other three 
 | Dotfiles | [lanej.github.com/static/logos/projects/dotfiles.png](https://github.com/lanej/lanej.github.com/blob/master/static/logos/projects/dotfiles.png) | `f7b328689796fe19ed9b2f8492bfc8b7d93c1873` |
 | Viewrule | [lanej.github.com/static/logos/projects/viewrule.png](https://github.com/lanej/lanej.github.com/blob/master/static/logos/projects/viewrule.png) | `1898d24e6180dd1030595c0ca3151e50b2f009bf` |
 | Socrates | [lanej.github.com/content/writing/socrates/socrates-bust.webp](https://github.com/lanej/lanej.github.com/blob/master/content/writing/socrates/socrates-bust.webp) | `def8c8450d68cd02a6f7ce38522c94b3e597b1ac` |
-| Headland | [Headland primary mark](https://github.com/lanej/sage-midnight/blob/main/brand/headland/marks/headland.svg) | `e642bdef947fd0b1c65a25a78af67f43f9052d98` |
+| Headland | [Headland primary mark](https://github.com/lanej/sage-midnight/blob/main/brand/headland/marks/headland.svg) | `0382594f93019859390e920ddf98f7b5253f9e43` |
